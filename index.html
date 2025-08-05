@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Southern Railway Ticket Booking</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <figure>
+                <img src="./assests/images/main_logo.jpg" alt="Southern Railway Logo">
+            </figure>
+            <h1>SOUTHERN RAILWAY</h1>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="component">
+                <div class="container">
+                    <div class="row">
+                        <div class="column">
+                            <form class="form" id="bookingForm">
+                                <h2>TICKET BOOKING</h2>
+
+                                <div class="ticket">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="age">Age</label>
+                                    <input type="number" id="age" name="age" placeholder="Enter Your Age" required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="idProof">ID Proof</label>
+                                    <input type="text" id="idProof" name="idProof" placeholder="ID Proof" required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="from">From</label>
+                                    <input type="text" id="from" name="from" placeholder="From" required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="to">To</label>
+                                    <input type="text" id="to" name="to" placeholder="To" required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="time">Time</label>
+                                    <input type="time" id="time" name="time" required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="date">Date</label>
+                                    <input type="date" id="date" name="date" required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="train">Train Name / No.</label>
+                                    <input type="text" id="train" name="train" placeholder="Train Name / No." required>
+                                </div>
+
+                                <div class="ticket">
+                                    <label for="meal">Meal Preference</label>
+                                    <input type="text" id="meal" name="meal" placeholder="Veg or Non-Veg">
+                                </div>
+
+                                <div class="ticket">
+                                    <label>Class</label><br>
+                                    <button type="button" class="class-btn" data-class="2S">2S</button>
+                                    <button type="button" class="class-btn" data-class="SL">SL</button>
+                                    <button type="button" class="class-btn" data-class="1A">1A</button>
+                                    <button type="button" class="class-btn" data-class="2A">2A</button>
+                                    <button type="button" class="class-btn" data-class="3A">3A</button>
+                                </div>
+
+                                <div class="ticket">
+                                    <button type="button" id="payNowBtn">Pay Now</button>
+                                    <button type="button" id="printPageBtn">Print Page</button>
+                                </div>
+                                <!-- <p><span class="label">Ticket ID:</span> ${ticketID}</p>
+                                <div style="text-align:center;">
+                                    <img src="./assets/images/main_logo.jpg" alt="Southern Railway Logo" width="80"
+                                        height="80">
+                                </div> -->
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>
